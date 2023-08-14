@@ -37,14 +37,14 @@ A metodologia de desenvolvimento adotada será ágil, dividindo o projeto em spr
 Cronograma Proposto:
 Duração Total: 8 semanas
 
-Sprint 1: Planejamento e Design (1 semana)
-Sprint 2: Cadastro e Edição de Contatos (1 semana)
-Sprint 3: Integração com Redes Sociais (1 semana)
-Sprint 4: Organização e Busca (1 semana)
-Sprint 5: Backup na Nuvem (1 semana)
-Sprint 6: Interface Responsiva (1 semana)
-Sprint 7: Testes e Ajustes (1 semana)
-Sprint 8: Apresentação e Entrega (1 semana)
+* Sprint 1: Planejamento e Design (1 semana)
+* Sprint 2: Cadastro e Edição de Contatos (1 semana)
+* Sprint 3: Integração com Redes Sociais (1 semana)
+* Sprint 4: Organização e Busca (1 semana)
+* Sprint 5: Backup na Nuvem (1 semana)
+* Sprint 6: Interface Responsiva (1 semana)
+* Sprint 7: Testes e Ajustes (1 semana)
+* Sprint 8: Apresentação e Entrega (1 semana)
 
 # Conclusão
 O desenvolvimento deste aplicativo de agenda de contatos visa atender às necessidades modernas de organização de contatos. Ao implementar funcionalidades inovadoras e adotar uma abordagem ágil, espera-se criar uma ferramenta valiosa para a gestão de contatos pessoais e profissionais, preparando os alunos para desafios do mundo real no desenvolvimento de software.
