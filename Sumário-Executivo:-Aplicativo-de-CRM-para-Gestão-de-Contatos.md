@@ -1,5 +1,3 @@
-Este sumário executivo apresenta um projeto de desenvolvimento de um aplicativo de Customer Relationship Management (CRM) voltado para a gestão eficaz de contatos pessoais e profissionais. O objetivo é criar uma solução inovadora e eficiente para ajudar os usuários a organizarem seus relacionamentos, impulsionando as interações e melhorando a comunicação. O aplicativo englobará funcionalidades de cadastro de contatos, categorização avançada, histórico de interações, integração de mídias sociais, análises de dados e uma interface intuitiva.
-
 # Introdução
 No mundo atual, a gestão de relacionamentos é essencial para o sucesso pessoal e profissional. Com a crescente importância das interações sociais e empresariais, um aplicativo de CRM se torna um aliado valioso para gerenciar contatos de maneira estratégica e eficaz.
 
