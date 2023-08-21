@@ -1,5 +1,5 @@
 # Introdução
-No mundo atual, a gestão de relacionamentos é essencial para o sucesso pessoal e profissional. Com a crescente importância das interações sociais e empresariais, um aplicativo de CRM se torna um aliado valioso para gerenciar contatos de maneira estratégica e eficaz.
+No contexto atual, onde as relações sociais e empresariais desempenham um papel fundamental, a gestão de relacionamentos se torna um fator determinante para o êxito pessoal e profissional. Nesse cenário, um aplicativo de CRM surge como uma ferramenta essencial, permitindo o gerenciamento estratégico e eficaz de contatos. Ao abordar as crescentes demandas por interações bem-organizadas e insights valiosos, este projeto de software tem como propósito desenvolver um aplicativo de CRM que potencialize a capacidade de indivíduos e empresas de cultivar conexões sólidas e tomar decisões informadas, impulsionando o sucesso no mundo moderno.
 
 # Objetivo do Projeto
 O principal objetivo deste projeto é desenvolver um aplicativo de CRM que ofereça:
