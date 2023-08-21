@@ -10,8 +10,6 @@ O principal objetivo deste projeto é desenvolver um aplicativo de CRM que ofere
 
 * Histórico de Interações: Registra automaticamente interações passadas, como reuniões, e-mails, telefonemas e anotações, para uma visão abrangente do relacionamento.
 
-* Integração de Mídias Sociais: Facilita a importação e atualização de informações de contatos a partir de redes sociais como LinkedIn, Twitter e Facebook.
-
 * Análises e Relatórios: Fornece insights sobre a eficácia das interações, a saúde dos relacionamentos e os padrões de comunicação, auxiliando em estratégias futuras.
 
 * Interface Intuitiva: Desenvolve uma interface responsiva e amigável, adaptada a dispositivos móveis e computadores, para uma experiência de usuário consistente.
