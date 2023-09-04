@@ -140,3 +140,9 @@ O aplicativo de CRM é uma solução destinada a auxiliar os usuários na gestã
   - Tipo: String
   - Data: Datetime
   - Descrição: Texto
+
+## 6. Conclusão 
+
+Este documento de análise definiu os requisitos, casos de uso e o diagrama de classes para o aplicativo de CRM de Gestão de Contatos. O objetivo principal é criar uma solução eficaz e intuitiva para a gestão de relacionamentos, tanto pessoais quanto profissionais.
+
+Com requisitos funcionais e não funcionais bem definidos, o aplicativo se esforça para atender às necessidades de usabilidade, desempenho, segurança e confiabilidade. A abordagem ágil de desenvolvimento permitirá ajustes flexíveis para atender às expectativas dos usuários.
