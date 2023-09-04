@@ -1,4 +1,4 @@
-# Documento de Análise: Aplicativo de CRM para Gestão de Contatos
+# Aplicativo de CRM para Gestão de Contatos
 
 ## 1. Visão Geral do Projeto
 
