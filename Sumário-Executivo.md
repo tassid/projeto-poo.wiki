@@ -1,3 +1,5 @@
+**# Aplicativo de CRM para Gestão de Contatos**
+
 # Introdução
 
 No contexto atual, a habilidade de administrar relacionamentos desempenha um papel vital tanto em âmbitos pessoais como profissionais. À medida que as interações sociais e empresariais adquirem maior importância, emerge a necessidade por ferramentas que possam amplificar a gestão estratégica de contatos. Dentro desse contexto, a concepção de um aplicativo de CRM (Gestão de Relacionamento com o Cliente) se destaca como um recurso inestimável para aprimorar e otimizar essas interações de forma eficaz.
