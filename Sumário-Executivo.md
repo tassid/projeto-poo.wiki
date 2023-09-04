@@ -1,4 +1,4 @@
-# ** Aplicativo de CRM para Gestão de Contatos**
+# Aplicativo de CRM para Gestão de Contatos
 
 # Introdução
 
