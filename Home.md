@@ -1,3 +1,1 @@
 Este sumário executivo apresenta um projeto de desenvolvimento de um aplicativo de Customer Relationship Management (CRM) voltado para a gestão eficaz de contatos pessoais e profissionais. O objetivo é criar uma solução eficiente para ajudar os usuários a organizarem seus relacionamentos, impulsionando as interações e melhorando a comunicação. O aplicativo englobará funcionalidades de cadastro de contatos, categorização avançada, histórico de interações e uma interface intuitiva.
-
-[Sumário Executivo](https://github.com/tassid/projeto-poo/wiki/Sum%C3%A1rio-Executivo:-Aplicativo-de-CRM-para-Gest%C3%A3o-de-Contatos)
